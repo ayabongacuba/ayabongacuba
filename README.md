@@ -2,7 +2,7 @@
 
 Computer Science and Computational & Applied Mathematics student at the University of the Witwatersrand (Wits).
 
-I'm interested in software engineering, algorithms, mathematics and intelligent systems. I enjoy understanding how things work, solving problems and building practical software.
+Interested in software engineering, algorithms, mathematics and intelligent systems. Passionate about understanding how things work, solving problems and building practical software.
 
 ## Selected Projects
 
