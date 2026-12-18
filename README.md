@@ -1,6 +1,6 @@
 # Ayabonga Cuba
 
-Computer Science and Applied Mathematics student at the University of the Witwatersrand (Wits).
+Computer Science and Computational & Applied Mathematics student at the University of the Witwatersrand (Wits).
 
 I'm interested in software engineering, algorithms, mathematics and intelligent systems. I enjoy understanding how things work, solving problems and building practical software.
 
